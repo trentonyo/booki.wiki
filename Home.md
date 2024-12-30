@@ -1,11 +1,11 @@
-Welcome to the **Booki** wiki!
+# Welcome to **Booki**!
 
 This documentation's primary audience is contributors to the code, not so much end-users. This is the intention while the tool is under development!
 
-FAQ
+## [FAQ](../Frequently-Asked-Questions)
 
-Project Design
+## [Project Design](../Project-Design)
 
-Configurations/Games
+## [Configurations/Games](../Configurations-Games)
 
-Technical Details
+## [Technical Details](../Technical-Details)
